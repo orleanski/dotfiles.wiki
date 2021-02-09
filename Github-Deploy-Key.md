@@ -8,7 +8,7 @@ As the name says, its primary function is to be used in the deploy process in re
 
 1.  Generate a ssh key
 
-	run `ssh-keygen -t rsa -b 4096 -C "{email}"`, leave the password empty as you want the deploy process keyboard-less.
+	run `ssh-keygen -t rsa -b 4096 -C "name@gmail.com"`, leave the password empty as you want the deploy process keyboard-less.
 
 	after the generation, file `id_rsa` and `id_rsa.pub` can be found under `.ssh` folder.
 
@@ -20,11 +20,7 @@ As the name says, its primary function is to be used in the deploy process in re
 
 3. Setup the git ssh key on the client machine
 
-	Git normally use the ssh key found in `.ssh/id_rsa` under user's home folder, so first you need to find out the home directory of the user.
-
-	> for example, on Ubuntu/Debian, in default, user `www-data`'s home directory is `/var/www`, so the ssh key file is `/var/www/.ssh/id_rsa`).
-
-	Then copy the `id_rsa` file from Step 1 to the right directory.
+	Git normally use the ssh key found in `~/.ssh/id_rsa`
 
 	You can test the connection by:
 	
