@@ -61,5 +61,5 @@ You can use `/.ssh/config` file to config different ssh key for different repo. 
 2. [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
 3. [Using Multiple Github Deploy Keys for a Single User on a Single Linux Server](http://snipe.net/2013/04/multiple-github-deploy-keys-single-server/)
-
+4. [Original article](https://gist.github.com/zhujunsan/a0becf82ade50ed06115)
 
