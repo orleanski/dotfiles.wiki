@@ -4,3 +4,4 @@
 * How to write a well structured [[README.md|A-good-structure-of-a-README-file]]
 * [[yadm on main branch]]
 * [[Github Deploy Key]]
+* [[BASH and ZSH initialization sequence]]
