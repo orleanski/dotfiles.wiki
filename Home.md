@@ -5,3 +5,4 @@
 * [[yadm on main branch]]
 * [[Github Deploy Key]]
 * [[BASH and ZSH initialization sequence]]
+* [[Collapsible sections text and code]]
