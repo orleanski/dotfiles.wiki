@@ -2,7 +2,7 @@
 
 Insall yadm in Gentoo ```emerge -vq yadm```
 
-Clone: ```yadm clone https://github.com/vyvox/dotfiles```
+Clone: ```yadm clone https://github.com/orleanski/dotfiles```
 
 or Pull ```yadm pull --rebase origin main```
 
@@ -28,7 +28,7 @@ Set default branch main for git init: ```git config --global init.defaultBranch 
 * For fresh [gentoo](gentoo.org) please install yadm
 ``# emerge -vq yadm``
 * Clone an existing repository
-``# yadm clone https://github.com/vyvox/dotfiles.git``
+``# yadm clone https://github.com/orleanski/dotfiles.git``
 
 ## Brand new with no repo
 * Initialize a new repository
@@ -41,6 +41,6 @@ When cloning
 * If you encounter any error when cloning, run
 ``yadm stash``
 * Then reclone with
-``# yadm clone -f https://github.com/vyvox/dotfiles.git``
+``# yadm clone -f https://github.com/orleanski/dotfiles.git``
 
-Please report any issues you have [here](https://github.com/vyvox/dotfiles/issues)
+Please report any issues you have [here](https://github.com/orleanski/dotfiles/issues)
